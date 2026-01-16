@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* font-family: "Work Sans", sans-serif; */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#hero {
+    background: linear-gradient(0deg, rgba(9.2, 8.93, 8.93, 1),rgba(16, 16, 16, 0) 100%),url(../assets/hero-bg.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 615px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#hero .hero-content {
+    width: 634px;
+}
+
+#hero .subtitle {
+    opacity: 0.8;
+    color: rgba(255, 255, 255, 1);
+    font-family: Work Sans;
+    font-style: SemiBold;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 38px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+#hero .title {
+    color: rgba(255, 255, 255, 1);
+    font-family: Work Sans;
+    font-style: Bold;
+    font-size: 39px;
+    font-weight: 700;
+    line-height: 40px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+#hero .slogan{
+    opacity: 0.8;
+    color: rgba(255, 255, 255, 1);
+    font-family: Work Sans;
+    font-style: Medium;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 28px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+.btn-container{
+    text-align: center;
+}
+.btn{
+    color: rgba(255, 255, 255, 1);
+    font-family: Work Sans;
+    font-style: SemiBold;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 23px;
+    letter-spacing: 0%;
+    text-align: center;
+    background-color: blueviolet;
+    border: none;
+    padding: 12px 23px 12px 23px;
+    cursor: pointer;
+}
+#card-box{
+    width: 884px ;
+    margin: 100px auto;
+}
+#card-box .info{
+
+}
+#card-box .title{
+    color: rgb(18, 18, 18);
+    font-family: Work Sans;
+    font-style: Bold;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 40px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+#card-box .subtitle{
+    opacity: 0.8;
+    color: #101010;
+    font-family: Work Sans;
+    font-style: Medium;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 28px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+.card-container{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    font-family: Work Sans;
+}
+.card{
+    max-width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.card .image-box img{
+    width: 100%;
+}
+.card .shop{
+    background-color: aqua;
+    padding: 10px 18px 10px 18px;
+    border-radius: 8px;
+    background: rgba(82, 195, 3, 0.15);
+}
+/* ABOUT US */
+#about-us {
+    font-family: Work Sans;
+    padding: 60px 0;
+}
+
+.about-container {
+    width: 900px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background-color: #ffffff;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-content {
+    flex: 1;
+    padding: 40px;
+}
+
+.about-content h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 20px;
+}
+
+.follow {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.social-icons a {
+    margin-right: 10px;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+/* SOCIAL SECTION */
+#social {
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url(../assets/social-bg.png);
+    background-size: cover;
+    background-position: center;
+    padding: 80px 0;
+    text-align: center;
+    color: white;
+    font-family: Work Sans;
+}
+
+.social-overlay {
+    width: 600px;
+    margin: auto;
+}
+
+.social-overlay h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.social-overlay p {
+    font-size: 14px;
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+.social-overlay .social-icons a {
+    color: white;
+    margin: 0 8px;
+    font-size: 18px;
+    text-decoration: none;
+}
